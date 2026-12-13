@@ -27,7 +27,6 @@
 - 🐍 Building projects with **Python, Pandas, NumPy and Scikit-Learn**
 - 🚀 Interested in **Generative AI, Agentic AI, AI Automation and LLM Applications**
 - 🧩 Regularly solving **DSA and logical problem-solving challenges**
-- 🌱 Currently learning **Deep Learning and FastAPI**
 - 📫 Reach me at **Khushi.workdesk@gmail.com**
 
 ---
