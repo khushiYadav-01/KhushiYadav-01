@@ -1,6 +1,6 @@
 <h1 align="center">Hey 👋, I'm Khushi Yadav</h1>
 
-<h3 align="center">AI Engineer | Data Science Learner | Problem Solver 🚀</h3>
+<h3 align="center">AI Engineer | Problem Solver 🚀</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
