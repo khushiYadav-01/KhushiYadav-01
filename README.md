@@ -15,7 +15,6 @@
   <a href="mailto:Khushi.workdesk@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=KhushiYadav-01&label=Profile%20Views&color=00C2FF&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
