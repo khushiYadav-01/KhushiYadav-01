@@ -22,11 +22,9 @@
 
 ## 💫 About Me
 
-- 🤖 Passionate about **Artificial Intelligence & Machine Learning**
-- 📊 Exploring **Data Science, Data Analytics and Predictive Modeling**
-- 🐍 Building projects with **Python, Pandas, NumPy and Scikit-Learn**
+- 🤖 Passionate about **Artificial Intelligence & Machine Learning** 
+- 🐍 Building real world projects **
 - 🚀 Interested in **Generative AI, Agentic AI, AI Automation and LLM Applications**
-- 🧩 Regularly solving **DSA and logical problem-solving challenges**
 - 📫 Reach me at **Khushi.workdesk@gmail.com**
 
 ---
