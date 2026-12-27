@@ -24,7 +24,6 @@
 - 🤖 Passionate about **Artificial Intelligence & Machine Learning** 
 - 🐍 Building real world projects
 - 🚀 Interested in **Generative AI, Agentic AI, AI Automation and LLM Applications**
-- 📫 Reach me at **Khushi.workdesk@gmail.com**
 
 ---
 
