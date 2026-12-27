@@ -101,15 +101,6 @@
 
 ---
 
-## 🎯 Current Focus
-
-- 🧠 Machine Learning Projects
-- ⚡ AI Automation
-- ✨ Generative AI Applications
-- 🤖 Agentic AI & AI Agents
-- 📈 Data Analytics & Visualization
-- 💡 DSA for Technical Interviews
-
 <!--
 ## 🚀 Featured Projects
 Apne best 2-3 projects yahan add karein (comment hata kar):
