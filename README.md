@@ -116,6 +116,3 @@ Apne best 2-3 projects yahan add karein (comment hata kar):
 
 > **"First, solve the problem. Then, write the code."** — John Johnson
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00C2FF&height=100&section=footer" alt="footer" />
-</p>
