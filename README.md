@@ -1,6 +1,6 @@
-<h1 align="center">Hey 👋, I'm Khushi Yadav</h1>
+<h1 align="center">Hey , I'm Khushi Yadav</h1>
 
-<h3 align="center">AI Engineer | Problem Solver 🚀</h3>
+<h3 align="center">AI Engineer | Problem Solver </h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -19,17 +19,17 @@
 
 ---
 
-## 💫 About Me
+## About Me
 
-- 🤖 Passionate about **Artificial Intelligence & Machine Learning** 
-- 🐍 Building real world projects
-- 🚀 Interested in **Generative AI, Agentic AI, AI Automation and LLM Applications**
+-  Passionate about **Artificial Intelligence & Machine Learning** 
+-  Building real world projects
+-  Interested in **Generative AI, Agentic AI, AI Automation and LLM Applications**
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-**💻 Languages**
+** Languages**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -40,7 +40,7 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
 </p>
 
-**🤖 Data Science & Machine Learning**
+**Data Science & Machine Learning**
 
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
@@ -51,7 +51,7 @@
   <img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning" />
 </p>
 
-**✨ Generative & Agentic AI**
+**Generative & Agentic AI**
 
 <p>
   <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge" alt="Generative AI" />
@@ -68,7 +68,7 @@
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
-**🧬 Vector Databases**
+**Vector Databases**
 
 <p>
   <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" alt="ChromaDB" />
@@ -76,7 +76,7 @@
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS" />
 </p>
 
-**☁️ Cloud & Deployment**
+**Cloud & Deployment**
 
 <p>
   <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
@@ -85,7 +85,7 @@
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
 </p>
 
-**⚙️ Tools & Technologies**
+**Tools & Technologies**
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -110,14 +110,14 @@ Apne best 2-3 projects yahan add karein (comment hata kar):
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=KhushiYadav-01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Khushi's GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhushiYadav-01&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
-## 🔥 GitHub Streak
+## GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=KhushiYadav-01&theme=tokyonight&hide_border=true" alt="GitHub streak" />
@@ -125,7 +125,7 @@ Apne best 2-3 projects yahan add karein (comment hata kar):
 
 ---
 
-## ✨ Motto
+##  Motto
 
 > **"First, solve the problem. Then, write the code."** — John Johnson
 
